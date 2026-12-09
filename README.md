@@ -1,13 +1,6 @@
-# Netflix Catalog Clustering
+# Netflix Content Intelligence
 
-Proyek UAS Mata Kuliah **Data Mining** untuk mengelompokkan (*clustering*) katalog film dan serial televisi Netflix ke dalam segmen konten tematik menggunakan perbandingan algoritma **K-Means** dan **Agglomerative Hierarchical Clustering**.
-
-## Mengapa Nama Proyek Ini Digunakan?
-Nama **Netflix Catalog Clustering** dipilih menggantikan *Netflix Content Intelligence* agar fokus proyek selaras langsung dengan ruang lingkup **Data Mining (Clustering)** tanpa melebar ke sistem rekomendasi atau *business intelligence* umum.
-
-Alternatif judul formal untuk sampul laporan atau slide presentasi UAS:
-- **Segmentasi Katalog Konten Netflix Menggunakan Perbandingan Algoritma K-Means dan Agglomerative Hierarchical Clustering**
-- **Analisis Clustering Katalog Konten Netflix Berbasis Fitur Teks TF-IDF dan TruncatedSVD**
+Proyek UAS Mata Kuliah **Data Mining** untuk mengelompokkan (*clustering*) katalog film dan serial televisi Netflix ke dalam segmen konten tematik menggunakan perbandingan algoritma **K-Means** dan **Agglomerative Hierarchical Clustering**, dilengkapi **Content-Based Recommendation System** berbasis **Cosine Similarity**.
 
 ## Struktur Folder
 ```text
@@ -28,9 +21,10 @@ netflix-catalog-clustering/
 4. **Modeling:** Pencarian jumlah cluster optimal (`k`) memakai *Elbow Method*, *Silhouette Score*, dan *Davies-Bouldin Index*, dilengkapi visualisasi *Truncated Dendrogram* (*Ward linkage*).
 5. **Evaluation:** Perbandingan kuantitatif **K-Means** vs **Agglomerative Clustering** menggunakan *Silhouette Score*, *Davies-Bouldin Index*, *Calinski-Harabasz Index*, dan *Adjusted Rand Index*.
 6. **Cluster Profiling & Insights:** Proyeksi 2D PCA, penamaan segmen cluster otomatis berbasis genre dominan, kata kunci utama TF-IDF, serta kesimpulan analisis.
+7. **Recommendation System (Cosine Similarity):** Mencari 5 konten paling mirip (*Recommended Titles*) dengan pilihan pengguna menggunakan *Cosine Similarity* pada matriks fitur teks TF-IDF.
 
 ## Cara Menjalankan di VS Code
-1. Buka VS Code, klik **File -> Open Folder**, lalu pilih folder `Downloads/netflix-catalog-clustering`.
+1. Buka VS Code, klik **File -> Open Folder**, lalu pilih folder `Documents/netflix-catalog-clustering`.
 2. Pastikan ekstensi **Python** dan **Jupyter** di VS Code sudah aktif.
 3. Buka file `netflix_catalog_clustering.ipynb`.
 4. Klik pemilih kernel di pojok kanan atas notebook, lalu pilih **Python Environments -> .venv (Python 3.x)**.
